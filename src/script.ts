@@ -21,10 +21,13 @@ async function main() {
 
   const newPost = await prisma.post.create({
     data: {
-      authorId: 1,
-      title: "Hello world 2!",
-      content: "This is my third post hehehe.",
+      authorId: 2,
+      title: "Hello world 6!",
+      content: "This is my make a post hehehe.",
       published: true,
+    },
+    include: {
+      author: true
     }
   })
   // console.log("Created user:", user);
